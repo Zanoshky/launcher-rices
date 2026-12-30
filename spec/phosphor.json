@@ -1,1 +1,2322 @@
-{"app":"phosphor","version":"","min":0,"options":[],"lines":[]}
+{
+ "app": "phosphor",
+ "version": "",
+ "min": 265,
+ "options": [
+  {
+   "section": "general",
+   "key": "theme",
+   "kind": "word",
+   "values": [
+    "phosphor",
+    "amber",
+    "matrix",
+    "ice",
+    "crimson",
+    "violet",
+    "cyan",
+    "sakura",
+    "toxic",
+    "navy",
+    "paper",
+    "chalk",
+    "riso",
+    "forest",
+    "evergreen",
+    "eink",
+    "catppuccin-mocha",
+    "tokyo-night",
+    "gruvbox",
+    "nord",
+    "catppuccin-latte",
+    "dracula",
+    "rose-pine",
+    "everforest",
+    "kanagawa",
+    "catppuccin-macchiato",
+    "pure-black",
+    "pure-white",
+    "gold",
+    "ember",
+    "jade",
+    "orchid",
+    "rosegold",
+    "blueprint",
+    "dune",
+    "nebula",
+    "miami",
+    "glacier",
+    "c128",
+    "gruvbox-material",
+    "rose-pine-moon",
+    "solarized-dark",
+    "tokyo-night-storm",
+    "kanagawa-dragon",
+    "rose-pine-dawn",
+    "one-dark",
+    "matte-black",
+    "catppuccin-frappe",
+    "tokyo-night-moon",
+    "oxocarbon",
+    "synthwave-84",
+    "osaka-jade",
+    "flexoki-light",
+    "monokai-pro",
+    "lumon",
+    "ristretto",
+    "cyberdream",
+    "hackerman",
+    "ethereal",
+    "c64",
+    "vt320",
+    "night-red",
+    "night-blue",
+    "night-yellow",
+    "night-pink",
+    "night-rose",
+    "night-green",
+    "day-blue",
+    "day-pink",
+    "day-green",
+    "day-orange",
+    "day-violet"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "wallpaper",
+   "kind": "word",
+   "values": [
+    "plain",
+    "cats_paw",
+    "dragon_sunset",
+    "falcon_heavy",
+    "kennedy_sunset",
+    "apollo_earthrise",
+    "iss_aurora",
+    "great_wave"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "background",
+   "kind": "text"
+  },
+  {
+   "section": "general",
+   "key": "scene",
+   "kind": "word",
+   "values": [
+    "off",
+    "rain",
+    "stars",
+    "embers",
+    "snow",
+    "aurora",
+    "fireflies",
+    "warp",
+    "tide",
+    "constellations",
+    "lava",
+    "circuit",
+    "meteors",
+    "storm",
+    "cycle",
+    "fire",
+    "plasma",
+    "life",
+    "pipes",
+    "terrain",
+    "aquarium",
+    "blossom",
+    "scope",
+    "globe",
+    "bonsai",
+    "nightfall",
+    "bubbles",
+    "glow",
+    "synthwave",
+    "city",
+    "hex",
+    "lowpoly",
+    "palms",
+    "ufo",
+    "highway",
+    "canal",
+    "matrix",
+    "topo",
+    "arctic"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "crt",
+   "kind": "word",
+   "values": [
+    "on",
+    "off"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "crt_look",
+   "kind": "word",
+   "values": [
+    "glass",
+    "amber",
+    "green",
+    "vhs",
+    "curved"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "wallpaper_weather",
+   "kind": "word",
+   "values": [
+    "on",
+    "off"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "weather_style",
+   "kind": "word",
+   "values": [
+    "sky",
+    "big",
+    "waybar"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "frame",
+   "kind": "word",
+   "values": [
+    "round",
+    "square",
+    "heavy",
+    "double",
+    "none"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "theme_auto",
+   "kind": "word",
+   "values": [
+    "off",
+    "sun",
+    "hours"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "theme_day",
+   "kind": "word",
+   "values": [
+    "none",
+    "phosphor",
+    "amber",
+    "matrix",
+    "ice",
+    "crimson",
+    "violet",
+    "cyan",
+    "sakura",
+    "toxic",
+    "navy",
+    "paper",
+    "chalk",
+    "riso",
+    "forest",
+    "evergreen",
+    "eink",
+    "catppuccin-mocha",
+    "tokyo-night",
+    "gruvbox",
+    "nord",
+    "catppuccin-latte",
+    "dracula",
+    "rose-pine",
+    "everforest",
+    "kanagawa",
+    "catppuccin-macchiato"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "theme_night",
+   "kind": "word",
+   "values": [
+    "none",
+    "phosphor",
+    "amber",
+    "matrix",
+    "ice",
+    "crimson",
+    "violet",
+    "cyan",
+    "sakura",
+    "toxic",
+    "navy",
+    "paper",
+    "chalk",
+    "riso",
+    "forest",
+    "evergreen",
+    "eink",
+    "catppuccin-mocha",
+    "tokyo-night",
+    "gruvbox",
+    "nord",
+    "catppuccin-latte",
+    "dracula",
+    "rose-pine",
+    "everforest",
+    "kanagawa",
+    "catppuccin-macchiato"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "night_filter",
+   "kind": "word",
+   "values": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40",
+    "50",
+    "60",
+    "70",
+    "80"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "see_through",
+   "kind": "int",
+   "min": 0,
+   "max": 3
+  },
+  {
+   "section": "general",
+   "key": "picture_strength",
+   "kind": "text"
+  },
+  {
+   "section": "general",
+   "key": "text_size",
+   "kind": "word",
+   "values": [
+    "small",
+    "medium",
+    "large"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "clock_font",
+   "kind": "word",
+   "values": [
+    "block",
+    "round",
+    "led",
+    "ascii",
+    "shade",
+    "round_led"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "mono",
+   "kind": "word",
+   "values": [
+    "system",
+    "vt323"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "animations",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "ripples",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "status_bar",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "nav_band",
+   "kind": "word",
+   "values": [
+    "off",
+    "fade",
+    "solid"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "top_bar",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "dock",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "dock_apps",
+   "kind": "int",
+   "min": 3,
+   "max": 8
+  },
+  {
+   "section": "general",
+   "key": "dock_fill",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "dock_full_names",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "app_names",
+   "kind": "word",
+   "values": [
+    "as_written",
+    "lowercase"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "shelf_icons",
+   "kind": "word",
+   "values": [
+    "theme_inks",
+    "real_colours",
+    "letters",
+    "as_drawn",
+    "as_drawn_tinted"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "shelf_labels",
+   "kind": "word",
+   "values": [
+    "auto",
+    "on",
+    "off"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "apps_compact",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "apps_list_icons",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "apps_head",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "apps_frame",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "apps_per_row",
+   "kind": "word",
+   "values": [
+    "auto",
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "apps_letters",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "apps_rail",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "visualizer",
+   "kind": "word",
+   "values": [
+    "mirror",
+    "bars",
+    "blocks",
+    "wave",
+    "dots",
+    "term",
+    "mono"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "visualizer_reflect",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "album_back",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "lock_theme",
+   "kind": "word",
+   "values": [
+    "home",
+    "phosphor",
+    "amber",
+    "matrix",
+    "ice",
+    "crimson",
+    "violet",
+    "cyan",
+    "sakura",
+    "toxic",
+    "navy",
+    "paper",
+    "chalk",
+    "riso",
+    "forest",
+    "evergreen",
+    "eink",
+    "catppuccin-mocha",
+    "tokyo-night",
+    "gruvbox",
+    "nord",
+    "catppuccin-latte",
+    "dracula",
+    "rose-pine",
+    "everforest",
+    "kanagawa",
+    "catppuccin-macchiato"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "lock_clock_style",
+   "kind": "word",
+   "values": [
+    "big",
+    "small"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "lock_sky",
+   "kind": "word",
+   "values": [
+    "weather",
+    "rain",
+    "snow",
+    "stars",
+    "off"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "lock_motion",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "lock_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "general",
+   "key": "lock_stat",
+   "kind": "word",
+   "values": [
+    "off",
+    "battery",
+    "day",
+    "year",
+    "weather",
+    "steps",
+    "holidays",
+    "moon"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "lock_scene",
+   "kind": "word",
+   "values": [
+    "home",
+    "off",
+    "rain",
+    "stars",
+    "embers",
+    "snow",
+    "aurora",
+    "fireflies",
+    "warp",
+    "tide",
+    "constellations",
+    "lava",
+    "circuit",
+    "meteors",
+    "storm",
+    "cycle",
+    "fire",
+    "plasma",
+    "life",
+    "pipes",
+    "terrain",
+    "aquarium",
+    "blossom",
+    "scope",
+    "globe",
+    "bonsai",
+    "nightfall",
+    "bubbles",
+    "glow",
+    "synthwave",
+    "city",
+    "hex",
+    "lowpoly",
+    "palms",
+    "ufo",
+    "highway",
+    "canal",
+    "matrix",
+    "topo",
+    "arctic"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "clock_colors",
+   "kind": "word",
+   "values": [
+    "theme",
+    "split",
+    "sunset",
+    "aurora",
+    "mono",
+    "flow"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "clock_layout",
+   "kind": "word",
+   "values": [
+    "auto",
+    "side",
+    "stacked"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "clock_colon",
+   "kind": "word",
+   "values": [
+    "blink",
+    "steady",
+    "pulse"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "clock_rail",
+   "kind": "word",
+   "values": [
+    "seconds",
+    "day"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "clock_date",
+   "kind": "word",
+   "values": [
+    "full",
+    "upper",
+    "week"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "clock_size",
+   "kind": "word",
+   "values": [
+    "auto",
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "section": "general",
+   "key": "clock_across",
+   "kind": "int",
+   "min": 0,
+   "max": 100
+  },
+  {
+   "section": "general",
+   "key": "clock_down",
+   "kind": "int",
+   "min": 0,
+   "max": 100
+  },
+  {
+   "section": "general",
+   "key": "clock_dim",
+   "kind": "int",
+   "min": 0,
+   "max": 90
+  },
+  {
+   "section": "windows",
+   "key": "ticker_style",
+   "kind": "word",
+   "values": [
+    "line",
+    "area",
+    "bars",
+    "candles",
+    "dots"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "binary_style",
+   "kind": "word",
+   "values": [
+    "bcd",
+    "binary"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "calendars_style",
+   "kind": "word",
+   "values": [
+    "list",
+    "cards",
+    "big",
+    "bars"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "convert_style",
+   "kind": "word",
+   "values": [
+    "card",
+    "terminal",
+    "chart"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "data_style",
+   "kind": "word",
+   "values": [
+    "bars",
+    "area",
+    "dots",
+    "calendar"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "define_style",
+   "kind": "word",
+   "values": [
+    "card",
+    "terminal",
+    "chips"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "word_style",
+   "kind": "word",
+   "values": [
+    "card",
+    "terminal",
+    "big",
+    "flash"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "donut_style",
+   "kind": "word",
+   "values": [
+    "ascii",
+    "shade",
+    "braille"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "fasting_style",
+   "kind": "word",
+   "values": [
+    "ring",
+    "arc",
+    "bar",
+    "timeline"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "fire_style",
+   "kind": "word",
+   "values": [
+    "ascii",
+    "blocks",
+    "braille"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "glyph_style",
+   "kind": "word",
+   "values": [
+    "round",
+    "square",
+    "bare"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "life_style",
+   "kind": "word",
+   "values": [
+    "blocks",
+    "cells",
+    "braille"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "lifedots_style",
+   "kind": "word",
+   "values": [
+    "dots",
+    "squares",
+    "braille",
+    "bar"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "live_style",
+   "kind": "word",
+   "values": [
+    "bars",
+    "pills",
+    "rings",
+    "dots"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "lyrics_style",
+   "kind": "word",
+   "values": [
+    "karaoke",
+    "terminal",
+    "single",
+    "words"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "mood_style",
+   "kind": "word",
+   "values": [
+    "pixels",
+    "dots",
+    "calendar",
+    "line"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "people_style",
+   "kind": "word",
+   "values": [
+    "circles",
+    "list",
+    "letters"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "planets_style",
+   "kind": "word",
+   "values": [
+    "list",
+    "sky",
+    "tonight",
+    "compass"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "pipes_neon",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "pipes_style",
+   "kind": "word",
+   "values": [
+    "heavy",
+    "light",
+    "round",
+    "double"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "ring_style",
+   "kind": "word",
+   "values": [
+    "arcs",
+    "dots",
+    "blocks",
+    "radial",
+    "timeline"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "screentime_style",
+   "kind": "word",
+   "values": [
+    "bars",
+    "line",
+    "dots",
+    "heat"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "screentime_gauge",
+   "kind": "word",
+   "values": [
+    "arc",
+    "ring"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "sea_style",
+   "kind": "word",
+   "values": [
+    "waves",
+    "surf",
+    "calm"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "wind_style",
+   "kind": "word",
+   "values": [
+    "streaks",
+    "rose",
+    "windsock",
+    "barbs",
+    "bars",
+    "calm"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "speed_style",
+   "kind": "word",
+   "values": [
+    "gauge",
+    "terminal",
+    "graph"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "term_cursor",
+   "kind": "word",
+   "values": [
+    "block",
+    "bar",
+    "underline"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "uptime_style",
+   "kind": "word",
+   "values": [
+    "status",
+    "terminal",
+    "graph"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "wifi_style",
+   "kind": "word",
+   "values": [
+    "list",
+    "channels",
+    "radar"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "apod_style",
+   "kind": "word",
+   "values": [
+    "dither",
+    "duotone",
+    "halftone",
+    "blocks",
+    "ascii",
+    "photo"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "hass_style",
+   "kind": "word",
+   "values": [
+    "tiles",
+    "terminal",
+    "graph"
+   ]
+  },
+  {
+   "section": "windows",
+   "key": "scanlines",
+   "kind": "list"
+  },
+  {
+   "section": "windows",
+   "key": "air_specks",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "air_grains",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "air_draw",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "apod_develop",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ambience_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ambience_real",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "art_type",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "art_twinkle",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "aurora_sway",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "aurora_stars",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "aurora_shimmer",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "binary_gradient",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "binary_afterglow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "binary_halo",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "breathe_trail",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "breathe_fill",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "breathe_bloom",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "calendars_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "calendars_sheen",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "convert_roll",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "convert_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "countdown_ring",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "countdown_gradient",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "countdown_flip",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "countdown_weeks",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "dash_ramp",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "dash_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "cycle_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "cycle_heads",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "cycle_tips",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "define_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "devices_map",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "devices_rows",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "devices_graph",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "devices_fill",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "dice_bounce",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "dice_flash",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "dice_gradient",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "dice_chart",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "data_rise",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "data_grad",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "data_pace",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "donut_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "donut_ramp",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "discord_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "discord_pulse",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "portfolio_fill",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "portfolio_flash",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "fasting_sweep",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "fasting_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "fire_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "fire_real",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "fire_sparks",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "gauges_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "gauges_ticks",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "glyph_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "glyph_fade",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "glyph_sweep",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "fortune_type",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "fortune_bubble",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "fortune_blink",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "gps_sweep",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "gps_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "gps_fade",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "git_fill",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "git_pulse",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "git_snake",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "git_spark",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "habits_heat",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "habits_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "habits_sweep",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "habits_party",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "holidays_art",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "holidays_confetti",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "hass_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "hass_pulse",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ip_decode",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "iss_glint",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "iss_night",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "iss_footprint",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "iss_lookup",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "lifedots_fill",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "lifedots_blink",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "launches_steam",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "launches_liftoff",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "launches_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "life_ghosts",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "life_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "life_ramp",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "live_sheen",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "live_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "matrix_depth",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "matrix_trail",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "matrix_heads",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "lyrics_sweep",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "lyrics_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "lyrics_ease",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "matchday_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "matchday_blink",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "network_fill",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "network_edge",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "network_digits",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "network_scan",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ping_beat",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ping_flash",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ping_sweep",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "people_hues",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "people_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "planets_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "planets_stars",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "mood_pop",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "mood_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "photo_develop",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "pet_idle",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "pet_bubbles",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "pet_gradient",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "progress_gradient",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "progress_shimmer",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "progress_map",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "onthisday_roll",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "onthisday_slide",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "onthisday_sepia",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "qr_sweep",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "qr_scan",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "qr_finder",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "radar_sweep",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "radar_loop",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "radar_pulse",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "punch_pulse",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "punch_slide",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "punch_gold",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "pipes_heads",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "pipes_age",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "pipes_dissolve",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ring_sweep",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ring_shimmer",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ring_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "quakes_ripples",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "quakes_night",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "quakes_seismo",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "quakes_shake",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "speed_sweep",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "speed_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "screentime_grow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "screentime_grad",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "screentime_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "rates_draw",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "rates_pulse",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "rates_flash",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "sensors_gradient",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "sensors_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "sensors_ease",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "since_roll",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "since_gold",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "since_ash",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "since_sheen",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "sea_foam",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "sea_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "sea_drift",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wind_streaks",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wind_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wind_gusts",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wind_ramp",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wind_count",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wind_peak",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wind_flap",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "emergency_ecg",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "emergency_breathe",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "emergency_beat",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "emergency_scan",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "emergency_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "emergency_red",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "emergency_still",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "tally_roll",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "tally_spark",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "tally_gold",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "snake_trail",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "snake_burst",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "snake_shatter",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "terminal_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "terminal_blink",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ticker_draw",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ticker_pulse",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ticker_flash",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "ticker_tape",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "stopwatch_sweep",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "stopwatch_chart",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "stopwatch_gradient",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "stopwatch_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "trace_packet",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "uptime_pulse",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "uptime_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "tldr_type",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "tldr_colour",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "tldr_flash",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "whoami_scan",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "whoami_light",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "water_slosh",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "water_bubbles",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "water_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wordclock_ignite",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wordclock_bloom",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wordclock_shimmer",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wifi_hues",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wifi_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "wifi_sweep",
+   "kind": "bool"
+  },
+  {
+   "section": "windows",
+   "key": "word_glow",
+   "kind": "bool"
+  },
+  {
+   "section": "pages",
+   "key": "order",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "plan_1",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "fold_plan_1",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "hide_1",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "title_1",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "label_1",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "plan_2",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "fold_plan_2",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "hide_2",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "title_2",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "label_2",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "plan_3",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "fold_plan_3",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "hide_3",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "title_3",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "label_3",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "plan_4",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "fold_plan_4",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "hide_4",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "title_4",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "label_4",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "plan_5",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "fold_plan_5",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "hide_5",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "title_5",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "label_5",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "plan_6",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "fold_plan_6",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "hide_6",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "title_6",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "label_6",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "plan_7",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "fold_plan_7",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "hide_7",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "title_7",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "label_7",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "plan_8",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "fold_plan_8",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "hide_8",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "title_8",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "label_8",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "plan_9",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "fold_plan_9",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "hide_9",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "title_9",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "label_9",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "plan_10",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "fold_plan_10",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "hide_10",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "title_10",
+   "kind": "text"
+  },
+  {
+   "section": "pages",
+   "key": "label_10",
+   "kind": "text"
+  }
+ ],
+ "lines": []
+}
