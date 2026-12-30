@@ -1,0 +1,34 @@
+name: Publish a look
+description: Put your look in the rice store of Hyprtile or Phosphor.
+title: "Look: "
+labels: ["look"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The app fills in this form for you: looks, rice store, publish this look.
+        Your look and your GitHub name become public. A look holds only settings. It cannot hold places, accounts or notes.
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: hyprtile or phosphor
+    validations: { required: true }
+  - type: input
+    id: rice_name
+    attributes:
+      label: Name of the look
+      placeholder: evening mint
+    validations: { required: true }
+  - type: input
+    id: about
+    attributes:
+      label: One line about it
+      placeholder: soft green glass over a dark lake
+  - type: textarea
+    id: conf
+    attributes:
+      label: The look
+      description: The text that the app copied.
+      render: ini
+    validations: { required: true }

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A problem with Hyprtile
+    url: https://github.com/Zanoshky/hyprtile-launcher/issues
+    about: Report bugs of the app there.
+  - name: A problem with Phosphor
+    url: https://github.com/Zanoshky/phosphor-launcher/issues
+    about: Report bugs of the app there.

@@ -1,0 +1,38 @@
+# Checks a look that comes in as an issue. The issue text is only read from the event file, never put in a command.
+# When Marko adds the label "approved", the look goes into the store and the issue closes.
+name: Look
+on:
+  issues:
+    types: [opened, edited, labeled]
+permissions:
+  contents: write
+  issues: write
+concurrency: look
+jobs:
+  look:
+    if: contains(github.event.issue.labels.*.name, 'look') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Check the look
+        if: github.event.action != 'labeled'
+        run: |
+          node scripts/rices.mjs issue "$GITHUB_EVENT_PATH" > "$RUNNER_TEMP/answer.md"
+          gh issue comment "$NUMBER" --edit-last --create-if-none --body-file "$RUNNER_TEMP/answer.md"
+      - name: Put it in the store
+        if: github.event.action == 'labeled' && github.event.label.name == 'approved' && github.event.sender.login == github.repository_owner
+        run: |
+          node scripts/rices.mjs accept "$GITHUB_EVENT_PATH"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hyprtile phosphor docs
+          git commit -m "Add the look of issue $NUMBER"
+          git push
+          gh issue close "$NUMBER" --comment "The look is in the store. Thank you."
