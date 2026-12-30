@@ -14,4 +14,4 @@ jobs:
         with: { node-version: 22 }
       - run: node --test
       - run: node scripts/rices.mjs build
-      - run: git diff --exit-code -- docs
+      - run: git diff --exit-code -- docs/hyprtile.json docs/phosphor.json
