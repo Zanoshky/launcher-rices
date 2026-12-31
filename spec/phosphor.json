@@ -1,6 +1,6 @@
 {
  "app": "phosphor",
- "version": "",
+ "version": "3.67",
  "min": 265,
  "options": [
   {
@@ -34,6 +34,7 @@
     "everforest",
     "kanagawa",
     "catppuccin-macchiato",
+    "prism",
     "pure-black",
     "pure-white",
     "gold",
@@ -241,7 +242,8 @@
     "rose-pine",
     "everforest",
     "kanagawa",
-    "catppuccin-macchiato"
+    "catppuccin-macchiato",
+    "prism"
    ]
   },
   {
@@ -275,7 +277,8 @@
     "rose-pine",
     "everforest",
     "kanagawa",
-    "catppuccin-macchiato"
+    "catppuccin-macchiato",
+    "prism"
    ]
   },
   {
@@ -517,7 +520,8 @@
     "rose-pine",
     "everforest",
     "kanagawa",
-    "catppuccin-macchiato"
+    "catppuccin-macchiato",
+    "prism"
    ]
   },
   {
@@ -1025,6 +1029,11 @@
   {
    "section": "windows",
    "key": "scanlines",
+   "kind": "list"
+  },
+  {
+   "section": "windows",
+   "key": "panel_colours",
    "kind": "list"
   },
   {

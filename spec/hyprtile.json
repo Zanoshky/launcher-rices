@@ -1,6 +1,6 @@
 {
  "app": "hyprtile",
- "version": "3.53",
+ "version": "3.57",
  "min": 256,
  "options": [
   {
@@ -468,6 +468,11 @@
     "rings",
     "list"
    ]
+  },
+  {
+   "section": "windows",
+   "key": "window_colours",
+   "kind": "list"
   },
   {
    "section": "windows",
